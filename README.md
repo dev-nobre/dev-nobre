@@ -115,7 +115,7 @@ I'm now steering my career toward **offensive security**, aiming to become a pen
 
 <div align="center">
 
-![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fdev-nobre%2Fdev-nobre%2F&labelColor=%230d0b14&countColor=%23dc2626)
+![Visitors](https://api.visitorbadge.io/api/visitors?path=dev-nobre-profile-2026&labelColor=%230d0b14&countColor=%23dc2626)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,45:211633,100:7C3AED&height=110&section=footer" width="100%" />
 
