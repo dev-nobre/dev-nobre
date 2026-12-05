@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,55:211633,100:DC2626&height=190&section=header&text=Gustavo%20Nobre&fontSize=50&fontColor=F5F3FF&fontAlignY=36&desc=Build.%20Break.%20Understand.&descSize=18&descAlignY=56&descColor=F5F3FF" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=22&duration=2600&pause=1100&color=EF4444&center=true&vCenter=true&width=640&lines=Software+Developer+%E2%86%92+Offensive+Security;Building+systems.+Breaking+them+ethically.;Understanding+how+they+really+work.)](https://github.com/dev-nobre)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=22&duration=2600&pause=1100&color=EF4444&center=true&vCenter=true&width=640&lines=Software+Developer+%E2%86%92+Offensive+Security;Building+systems.+Breaking+them.;Understanding+how+they+really+work.)](https://github.com/dev-nobre)
 
 <sub><code>Information Systems student</code> · <code>Software developer</code> · <code>Heading into offensive security</code></sub>
 
