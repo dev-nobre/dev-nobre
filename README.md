@@ -26,41 +26,33 @@ I'm now steering my career toward **offensive security**, aiming to become a pen
 
 <h2><img align="center" src="https://capsule-render.vercel.app/api?type=rect&color=DC2626&height=4" width="18" height="4" />&nbsp; Featured Projects</h2>
 
-<table>
-  <tr>
-    <td>
-      <strong>Portfolio</strong> — Personal Platform, CMS & Resume Builder<br/>
-      Bilingual portfolio (pt-BR / en) · Private admin workspace · GitHub sync · Markdown knowledge base · PDF resume builder · Security by design<br/>
-      <sub>React · TypeScript · Vite · Tailwind CSS · Node.js · Express · MongoDB</sub><br/><br/>
-      <img src="https://img.shields.io/badge/status-in_development-DC2626?style=flat-square&labelColor=0D0B14" />
-      <a href="https://github.com/dev-nobre/portfolio">
-        <img src="https://img.shields.io/badge/view_repository-7C3AED?style=flat-square&logo=github&logoColor=white" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>EmberDesk</strong> — SaaS Helpdesk & Ticketing System<br/>
-      Multi-tenant architecture · JWT auth · Role-based access · Asset tracking · Knowledge base · Native client app integration<br/>
-      <sub>React · Node.js · Express · MongoDB · Vite · Tailwind CSS</sub><br/><br/>
-      <img src="https://img.shields.io/badge/status-in_development-DC2626?style=flat-square&labelColor=0D0B14" />
-      <a href="https://github.com/dev-nobre/EmberDesk">
-        <img src="https://img.shields.io/badge/view_repository-7C3AED?style=flat-square&logo=github&logoColor=white" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>Signature Studio</strong> — Multi-Tenant Email Signature Generator<br/>
-      Live preview · Light/Dark themes · Adjustable font size · Responsive layout · Accessibility-first UI · OAuth and RBAC coming soon<br/>
-      <sub>Next.js · React · TypeScript · Tailwind CSS</sub><br/><br/>
-      <img src="https://img.shields.io/badge/status-in_development-DC2626?style=flat-square&labelColor=0D0B14" />
-      <a href="https://github.com/dev-nobre/Signature-Studio">
-        <img src="https://img.shields.io/badge/view_repository-7C3AED?style=flat-square&logo=github&logoColor=white" />
-      </a>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/dev-nobre/portfolio"><img src="./assets/portfolio.svg" width="100%" alt="Portfolio: personal platform, CMS and resume builder." /></a>
+
+My personal platform, and the project where I practice everything at once: a bilingual public portfolio (pt-BR / en), a private admin workspace that will publish my GitHub projects, a Markdown knowledge base and a resume builder that exports PDFs. I'm building it in small, reviewed steps, with security in each one: validated input, hardened HTTP headers and least-privilege database access.
+
+`React` `TypeScript` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB`
+
+**[See the code](https://github.com/dev-nobre/portfolio)**
+
+<br />
+
+<a href="https://github.com/dev-nobre/EmberDesk"><img src="./assets/emberdesk.svg" width="100%" alt="EmberDesk: multi-tenant helpdesk and ticketing for IT support teams." /></a>
+
+EmberDesk is a helpdesk for IT companies that support several clients. Each company works in its own isolated space, with tickets, comments and satisfaction ratings, clients and branches, asset tracking and role-based access for admins and agents. Next up: reports, notifications, a knowledge base and a desktop client app.
+
+`React` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB` `JWT`
+
+**[See the code](https://github.com/dev-nobre/EmberDesk)**
+
+<br />
+
+<a href="https://github.com/dev-nobre/Signature-Studio"><img src="./assets/signature-studio.svg" width="100%" alt="Signature Studio: create and standardize professional email signatures across a team." /></a>
+
+Signature Studio is a workspace for creating and standardizing email signatures across a team. The foundation is in place: app layout and navigation, light, dark and system themes, and font size preferences saved in the browser. Next: the signature editor with live preview, reusable templates, HTML export and team management.
+
+`Next.js` `TypeScript` `React` `Tailwind CSS`
+
+**[See the code](https://github.com/dev-nobre/Signature-Studio)**
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:DC2626&height=2" width="100%" />
 
