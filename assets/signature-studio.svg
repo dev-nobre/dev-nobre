@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Signature Studio</title>
+  <desc id="d">A workspace for creating and managing professional email signatures.</desc>
+  <style>
+    .sans { font-family: Geist, 'Segoe UI', Inter, Arial, sans-serif; }
+    .mono { font-family: 'Geist Mono', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+    @media (prefers-reduced-motion: no-preference) {
+      .sheet { opacity: 0; animation: rise .8s cubic-bezier(.22,1,.36,1) .2s forwards; }
+      .caret { animation: blink 1.1s steps(1) infinite; }
+      .knob { animation: slide 4s ease-in-out 1.2s infinite; }
+    }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes slide { 0%, 40% { transform: translateX(0); } 50%, 90% { transform: translateX(28px); } 100% { transform: translateX(0); } }
+  </style>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#2F342D"/>
+    </pattern>
+    <linearGradient id="fadeGrid" x1="0" x2="1">
+      <stop offset="0.35" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="1200" height="340" fill="url(#fadeGrid)"/></mask>
+    <radialGradient id="glow" cx="0.8" cy="0.3" r="0.5">
+      <stop offset="0" stop-color="#C6FF3D" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#C6FF3D" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="340" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="#1A1D19"/>
+    <rect width="1200" height="340" fill="url(#dots)" mask="url(#gridMask)"/>
+    <rect width="1200" height="340" fill="url(#glow)"/>
+
+    <g class="sheet">
+      <rect x="690" y="62" width="400" height="196" rx="16" fill="#252924" stroke="#3A4037"/>
+      <g fill="#3A4037">
+        <circle cx="712" cy="82" r="4"/><circle cx="726" cy="82" r="4"/><circle cx="740" cy="82" r="4"/>
+      </g>
+      <line x1="690" y1="100" x2="1090" y2="100" stroke="#3A4037"/>
+
+      <rect x="716" y="126" width="60" height="60" rx="14" fill="#C6FF3D"/>
+      <text class="sans" x="746" y="164" font-size="22" font-weight="700" text-anchor="middle" fill="#171A16">YN</text>
+
+      <text class="sans" x="796" y="146" font-size="21" font-weight="700" fill="#F1F3EE">Your Name</text>
+      <rect class="caret" x="914" y="128" width="2" height="22" fill="#C6FF3D"/>
+      <text class="sans" x="796" y="172" font-size="15" fill="#A9AFA3">Role · Team</text>
+
+      <line x1="716" y1="204" x2="1064" y2="204" stroke="#3A4037"/>
+      <g fill="#2F342D">
+        <rect x="716" y="220" width="120" height="8" rx="4"/>
+        <rect x="848" y="220" width="96" height="8" rx="4"/>
+        <rect x="956" y="220" width="64" height="8" rx="4"/>
+      </g>
+    </g>
+
+    <g class="mono" font-size="13">
+      <rect x="690" y="278" width="76" height="34" rx="17" fill="#252924" stroke="#3A4037"/>
+      <g class="knob">
+        <circle cx="709" cy="295" r="11" fill="#C6FF3D"/>
+      </g>
+      <text x="782" y="300" fill="#A9AFA3">light / dark / system</text>
+
+      <rect x="986" y="278" width="104" height="34" rx="10" fill="#252924" stroke="#3A4037"/>
+      <text x="1006" y="300" font-size="12" fill="#A9AFA3">A</text>
+      <rect x="1024" y="284" width="26" height="22" rx="6" fill="#C6FF3D"/>
+      <text x="1031" y="301" font-size="15" fill="#171A16">A</text>
+      <text x="1058" y="302" font-size="19" fill="#A9AFA3">A</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="19.5" fill="none" stroke="#3A4037"/>
+
+  <g>
+    <rect x="56" y="44" width="34" height="34" rx="9" fill="#C6FF3D"/>
+    <text class="sans" x="73" y="68" font-size="18" font-weight="700" text-anchor="middle" fill="#171A16">S</text>
+    <text class="mono" x="104" y="66" font-size="15" letter-spacing="2" fill="#A9AFA3">WEB APP · WORKSPACE</text>
+  </g>
+  <text class="sans" x="54" y="142" font-size="58" font-weight="700" letter-spacing="-1.5" fill="#F1F3EE">Signature Studio</text>
+  <text class="sans" x="56" y="188" font-size="22" fill="#A9AFA3">Create and standardize professional</text>
+  <text class="sans" x="56" y="218" font-size="22" fill="#A9AFA3">email signatures across a team.</text>
+
+  <g class="mono" font-size="13" letter-spacing="1.5">
+    <rect x="56" y="258" width="178" height="32" rx="8" fill="#2A3318" stroke="#5B7A1A"/>
+    <circle cx="74" cy="274" r="4" fill="#C6FF3D"/>
+    <text x="88" y="279" fill="#DDFF8F">IN DEVELOPMENT</text>
+    <rect x="246" y="258" width="100" height="32" rx="8" fill="#252924" stroke="#3A4037"/>
+    <text x="262" y="279" fill="#F1F3EE">NEXT.JS</text>
+  </g>
+</svg>
